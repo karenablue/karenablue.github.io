@@ -20,14 +20,21 @@ body {
 }
 .top-nav {
   gap: 12px;
+  align-items: center;
 }
 .top-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   background: var(--cream);
   padding: 8px 17px;
   min-height: 40px;
   border: 1px solid var(--ink);
   border-radius: 50%;
   font-size: 11px;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
   box-shadow: 2px 2px 0 #9f85c3;
 }
 .top-nav a:hover {
@@ -44,6 +51,19 @@ body {
 }
 .welcome-heading .section-label {
   font-size: 10px;
+}
+.welcome-heading .hero-role {
+  max-width: 720px;
+  margin: 16px auto 0;
+  font-size: clamp(17px, 1.8vw, 21px);
+  line-height: 1.4;
+}
+.welcome-heading .hero-description {
+  max-width: 620px;
+  margin: 8px auto 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--muted);
 }
 .welcome-heading h1 {
   display: flex;
