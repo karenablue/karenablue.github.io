@@ -220,7 +220,104 @@ html body.portfolio-page {
   color: var(--muted);
 }
 .post-image {
+  background: var(--lavender);
+}
+.theme-board {
+  position: absolute;
+  inset: 11% 8%;
+  display: flex;
+  flex-direction: column;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 7px 8px 0 var(--violet);
+  overflow: hidden;
+}
+.theme-board-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
   background: var(--blue);
+  border-bottom: 2px solid var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+.theme-board-bar i {
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--butter);
+}
+.theme-board-bar i:nth-child(2) {
+  background: var(--pink);
+}
+.theme-board-bar i:nth-child(3) {
+  background: #fff;
+}
+.theme-board-bar span {
+  margin-left: 6px;
+}
+.theme-board-notes {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 1fr;
+  gap: 10px;
+  padding: 14px;
+}
+.theme-board-notes span {
+  padding: 8px 9px;
+  border: 1.5px solid var(--ink);
+  border-radius: 5px;
+  font: 600 13px/1.25 var(--body);
+  box-shadow: 2px 3px 0 #30284622;
+  background: var(--butter);
+  transform: rotate(-1.5deg);
+}
+.theme-board-notes span:nth-child(2) {
+  background: var(--pink);
+  transform: rotate(1.2deg);
+}
+.theme-board-notes span:nth-child(3) {
+  background: var(--blue);
+  transform: rotate(-0.8deg);
+}
+.theme-board-notes span:nth-child(4) {
+  background: #d4f3e2;
+  transform: rotate(0.8deg);
+}
+.theme-board-notes span:nth-child(5) {
+  background: #ffe0c7;
+  transform: rotate(-1.2deg);
+}
+.theme-board-notes span:nth-child(6) {
+  background: var(--lavender);
+  transform: rotate(1.5deg);
+}
+.theme-board-notes b {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: var(--violet);
+}
+@media (max-width: 560px) {
+  .theme-board {
+    inset: 8% 6%;
+  }
+  .theme-board-notes {
+    gap: 7px;
+    padding: 10px;
+  }
+  .theme-board-notes span {
+    padding: 6px 7px;
+    font-size: 10.5px;
+  }
+  .theme-board-notes b {
+    font-size: 8.5px;
+  }
 }
 .observation-art {
   position: absolute;
