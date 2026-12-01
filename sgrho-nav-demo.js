@@ -41,7 +41,7 @@
 
   function brand(small) {
     return '<button type="button" class="nd-brand' + (small ? " small" : "") + '" data-home aria-label="Home">' +
-      '<img src="images/sgrho/sgrho-crest.png" alt="" width="96" height="128">' +
+      '<img src="/images/sgrho/sgrho-crest.png" alt="" width="96" height="128">' +
       '<span class="nd-wordmark"><b>Sigma Gamma Rho</b><small>Sorority, Inc.®</small></span></button>';
   }
   function body() {

@@ -27,7 +27,7 @@
     if (!sizes.length) sizes = ["M"];
     items.push({ id: i, name: "SHEIN " + NAMES[(k + i) % NAMES.length] + ", " + color, color: color,
       price: Math.round(price * 100) / 100, disc: rnd() > 0.5 ? Math.round(10 + rnd() * 20) : 0,
-      sizes: SIZES.filter(function (z) { return sizes.indexOf(z) > -1; }), img: "images/shein/product-" + (1 + ((k + i) % 4)) + ".jpg" });
+      sizes: SIZES.filter(function (z) { return sizes.indexOf(z) > -1; }), img: "/images/shein/product-" + (1 + ((k + i) % 4)) + ".jpg" });
   }
 
   var screen = root.querySelector(".sd-screen"), stage = root.querySelector(".sd-stage"), status = root.querySelector(".sd-status");
