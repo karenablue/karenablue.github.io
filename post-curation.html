@@ -20,6 +20,34 @@
     <link rel="stylesheet" href="direction-y2k.css" />
     <link rel="stylesheet" href="portfolio.css" />
     <script src="portfolio.js" defer></script>
+    <style>
+      .pc-evidence{margin:10px 0 0;font-size:.95rem;line-height:1.6;color:var(--muted)}
+      .pc-trace{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;gap:14px;margin:22px 0 10px}
+      .pc-trace .arrow{font:700 1.4rem var(--round);color:var(--violet)}
+      .pc-notes{display:grid;gap:10px}
+      .pc-note{padding:10px 12px;border:2px solid var(--ink);border-radius:6px;background:var(--butter);font-size:.88rem;line-height:1.35;box-shadow:3px 3px 0 rgba(48,40,70,.15)}
+      .pc-note:nth-child(even){background:var(--pink);transform:rotate(1deg)}
+      .pc-note:nth-child(odd){transform:rotate(-1deg)}
+      .pc-cluster,.pc-theme{padding:16px;border:2px solid var(--ink);border-radius:14px;font-weight:700;line-height:1.35}
+      .pc-cluster{background:var(--blue)}
+      .pc-theme{background:var(--violet);color:#fff}
+      .pc-cluster small,.pc-theme small{display:block;margin-bottom:6px;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;opacity:.85}
+      .pc-journey{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:22px 0 10px;padding:0;list-style:none}
+      .pc-stage{display:flex;flex-direction:column;border:2px solid var(--ink);border-radius:14px;background:var(--cream);overflow:hidden}
+      .pc-stage h3{margin:0;padding:10px 12px;background:var(--lavender);border-bottom:2px solid var(--ink);font:700 .88rem/1.25 var(--body)}
+      .pc-mood{position:relative;height:84px;border-bottom:1.5px dashed var(--line);background:linear-gradient(to bottom,rgba(212,243,226,.6),rgba(255,215,229,.6))}
+      .pc-mood i{position:absolute;left:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border:2px solid var(--ink);border-radius:50%;background:var(--butter)}
+      .pc-mood b{position:absolute;left:0;right:0;bottom:4px;text-align:center;font-size:.74rem;font-weight:700;color:var(--ink)}
+      .pc-stage p{margin:0;padding:10px 12px;font-size:.82rem;line-height:1.4}
+      .pc-stage p + p{padding-top:0}
+      .pc-stage .opp{margin-top:auto;background:#efe6ff;border-top:1.5px solid var(--line);font-weight:600}
+      @media (max-width:900px){.pc-journey{grid-template-columns:repeat(3,1fr)}}
+      @media (max-width:620px){
+        .pc-journey{grid-template-columns:repeat(2,1fr)}
+        .pc-trace{grid-template-columns:1fr}
+        .pc-trace .arrow{justify-self:center;transform:rotate(90deg)}
+      }
+    </style>
     <meta property="og:type" content="article" />
     <meta property="og:title" content="What goes into a post? | Designed by Karena" />
     <meta property="og:description" content="Six observations and six interviews on how people curate social media posts and how their audience shapes the effort." />
@@ -62,10 +90,11 @@
           >Research · team observation and interview study · DePaul HCI 445</span
         >
         <h1>What goes into a post?</h1>
+        <p class="case-deck">People don’t need faster posting so much as less pressure while they decide. Across 12 research sessions, the slow parts of posting were the moments where effort turned into worry about how others would see them.</p>
         <div class="stat-grid">
           <div class="stat-card">
             <span>My contribution</span
-            ><strong>Researcher on a team of 3. I ran observation and interview sessions, took part in affinity diagramming, and helped build the personas, scenarios, priority matrix, and journey map.</strong>
+            ><strong>Researcher on a team of 3. I ran 1 of the 6 observations and 2 of the 6 interviews, and those sessions produced most of the location-privacy evidence behind Theme 6. I also worked on the affinity diagrams, personas, scenarios, priority matrix, and journey map.</strong>
           </div>
           <div class="stat-card">
             <span>Deliverable</span
@@ -109,31 +138,50 @@
 <p class="section-note">six themes that held across both phases</p>
 <h2>Key evidence</h2>
 </div>
-<p class="lead-in">Six themes held across both phases.</p>
+<p class="lead-in">We grouped observation and interview notes on affinity diagrams. Six themes held across both phases. Here is how one theme came together:</p>
+<div class="pc-trace" role="group" aria-label="Example of how notes became a theme">
+<div class="pc-notes" aria-label="Paraphrased research notes">
+<div class="pc-note">Came back to a draft later to see it with fresh eyes</div>
+<div class="pc-note">Saved two or three versions to compare</div>
+<div class="pc-note">Forgot drafts until scrolling past them by chance</div>
+<div class="pc-note">Felt a draft went stale after about a week</div>
+</div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="pc-cluster"><small>Cluster</small>Stepping away helps, but drafts get forgotten</div>
+<span class="arrow" aria-hidden="true">→</span>
+<div class="pc-theme"><small>Theme 2</small>Posting happens over time</div>
+</div>
+<p class="small-note">Notes are paraphrased and anonymized. The original boards hold participant notes and are not published.</p>
 <div class="principle-list">
 <div class="principle">
 <h3>1. Choosing and editing visuals is the bottleneck</h3>
-<p>Narrowing photos took the longest, from an hour to several days across sittings.</p>
+<p>Narrowing photos took the longest part of the process.</p>
+<p class="pc-evidence"><strong>Evidence:</strong> times ranged from about an hour for a five-photo post to three to five days of 30-minute sittings to cut 30+ photos down to Instagram’s 20-image limit. People compared near-identical shots and checked how they looked in each.</p>
 </div>
 <div class="principle">
 <h3>2. Posting happens over time</h3>
-<p>People pause on purpose to get a fresh view, but pauses also cause forgotten drafts and posts that go stale.</p>
+<p>Pausing was useful and risky at once.</p>
+<p class="pc-evidence"><strong>Evidence:</strong> people let drafts sit for a day, came back after a break, or kept two or three versions to compare. The same pauses also led to drafts that were forgotten or that felt stale by the time they came back.</p>
 </div>
 <div class="principle">
 <h3>3. The audience shapes the effort</h3>
 <p>People kept small or private audiences because it lowered the pressure, and saved their most polished work for wider ones.</p>
+<p class="pc-evidence"><strong>Evidence:</strong> several people ran a main account plus a casual “spam” account or used Close Friends. Quick, goofy posts went to the small group, and carefully chosen photos went to the main account.</p>
 </div>
 <div class="principle">
 <h3>4. Self-criticism and social worry slow people down</h3>
 <p>Doubts about appearance mixed with worry about how others would react.</p>
+<p class="pc-evidence"><strong>Evidence:</strong> people dropped posts over a crooked smile or a blurry shot, and some lost their excitement before they finished. Others held back because of what came after posting: few likes compared with views, or catch-up messages they felt they had to answer.</p>
 </div>
 <div class="principle">
 <h3>5. Music, lyrics, and quotes set the vibe</h3>
 <p>Finding the right match was a slow search of its own.</p>
+<p class="pc-evidence"><strong>Evidence:</strong> people searched by mood rather than by song title. One Reel took about three hours, mostly to cut clips to a song’s beat, and some people asked friends to help choose the music.</p>
 </div>
 <div class="principle">
 <h3>6. Privacy shapes what and when people post</h3>
 <p>Location worries led people to cancel posts or wait until they were home.</p>
+<p class="pc-evidence"><strong>Evidence:</strong> participants turned off location features and posted vacation photos only after getting home, and one canceled a post that showed where he was. Two interviewees raised location privacy on their own. When we then showed a concept for a location heads-up before posting, the others supported it too.</p>
 </div>
 </div>
 </section>
@@ -143,6 +191,16 @@
 <p class="section-note">what the themes point toward</p>
 <h2>Design implications</h2>
 </div>
+<p class="lead-in">Our journey map shows where the pressure builds. Feelings dip while people sort and compare photos and again when they check who will see the post. Each dip points to an opportunity.</p>
+<ol class="pc-journey" aria-label="Customer journey map: six stages of posting a curated photo post">
+<li class="pc-stage"><h3>1. Decide to post</h3><div class="pc-mood"><i style="top:22%"></i><b>Motivated</b></div><p>Posting takes longer than expected, so it gets put off.</p><p class="opp">A quick start that saves time</p></li>
+<li class="pc-stage"><h3>2. Gather photos</h3><div class="pc-mood"><i style="top:58%"></i><b>Overwhelmed</b></div><p>Too many near-duplicates to sort through.</p><p class="opp">Group by event and stack near-duplicates</p></li>
+<li class="pc-stage"><h3>3. Select and compare</h3><div class="pc-mood"><i style="top:66%"></i><b>Frustrated</b></div><p>No side-by-side view to compare shots.</p><p class="opp">Star favorites and compare side by side</p></li>
+<li class="pc-stage"><h3>4. Edit and add vibe</h3><div class="pc-mood"><i style="top:40%"></i><b>Unsure</b></div><p>Choosing music is slow, and edits can be lost.</p><p class="opp">Search music by vibe and save every edit</p></li>
+<li class="pc-stage"><h3>5. Check audience</h3><div class="pc-mood"><i style="top:62%"></i><b>Anxious</b></div><p>No warning about location or which account a post goes to.</p><p class="opp">Show the audience and flag location</p></li>
+<li class="pc-stage"><h3>6. Share or save</h3><div class="pc-mood"><i style="top:28%"></i><b>Relieved or drained</b></div><p>Drafts may not keep every edit.</p><p class="opp">Autosave drafts and preview before posting</p></li>
+</ol>
+<p class="small-note">Higher dots mean more positive feelings. The map centers on two personas (see Supporting research) and draws on both phases.</p>
 <div class="principle-list">
 <div class="principle">
 <h3>Support photo curation without judgment</h3>
