@@ -303,6 +303,109 @@ html body.portfolio-page {
   letter-spacing: 0.1em;
   color: var(--violet);
 }
+.bank-compare {
+  position: absolute;
+  inset: 22% 9% 6% 6%;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 16px;
+  align-items: center;
+}
+.bank-card {
+  padding: 14px 14px 16px;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 5px 6px 0 #30284622;
+  font-family: var(--body);
+}
+.bank-card-a {
+  transform: rotate(-3deg);
+  opacity: 0.92;
+}
+.bank-card-b {
+  transform: rotate(2deg);
+  box-shadow: 7px 8px 0 var(--violet);
+}
+.bank-card small {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 8px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--pink);
+  font-size: 10px;
+  font-weight: 700;
+}
+.bank-card-b small {
+  background: var(--blue);
+}
+.bank-card p {
+  margin: 0;
+}
+.bank-label {
+  font-size: 11px;
+  color: var(--muted);
+}
+.bank-amount {
+  font: 700 30px/1.1 var(--round);
+  color: var(--violet);
+}
+.bank-route {
+  margin-bottom: 10px !important;
+  font-size: 12px;
+  font-weight: 600;
+}
+.bank-why {
+  margin-bottom: 10px !important;
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: var(--lavender);
+  font-size: 10.5px;
+  line-height: 1.35;
+}
+.bank-why b {
+  display: block;
+  color: var(--violet);
+}
+.bank-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.bank-btn {
+  display: inline-block;
+  padding: 5px 10px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+.bank-btn.solid {
+  background: var(--butter);
+}
+@media (max-width: 560px) {
+  .bank-compare {
+    inset: 10% 5% 8%;
+    gap: 10px;
+  }
+  .bank-card {
+    padding: 10px;
+  }
+  .bank-amount {
+    font-size: 22px;
+  }
+  .bank-card small,
+  .bank-label,
+  .bank-route,
+  .bank-btn {
+    font-size: 9px;
+  }
+  .bank-why {
+    font-size: 9px;
+  }
+}
 @media (max-width: 560px) {
   .theme-board {
     inset: 8% 6%;
